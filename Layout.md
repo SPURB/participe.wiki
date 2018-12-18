@@ -13,7 +13,7 @@ Ao abrir a página de uma consulta, a capa é o elemento que preenche toda a lar
 O box posicionado ao centro da capa contém informações básicas como o número de contribuições, um indicador para verificar se a consulta está aberta ou encerrada, além de espaços para textos introdutórios.
 
 # Índice
-O índice é gerado automaticamente a partir dos títulos do conteúdo da consulta a partir da atribuição da classe `titulo` aos elementos determinados (`<h1 class="titulo">[título aqui]</h1>`, por exemplo).
+O índice é gerado automaticamente a partir dos títulos do conteúdo da consulta a partir da atribuição da classe `titulo` aos elementos determinados (`<h1 class="titulo">[título aqui]</h1>`, por exemplo), e depois de encapsular o conteúdo da seção dentro de uma *tag* `<section></section>`.
 
 ![Índice em nuvem e índice em lista](https://github.com/SPURB/wiki-assets/blob/master/participe/indice.gif)
 
@@ -22,7 +22,7 @@ Em tamanhos reduzidos, o índice se localiza imediatamente antes do texto, no fo
 Os títulos devem ser significativos mas simples e, sempre que possível, curtos.
 
 # Conteúdo
-É dividido em seções (determinadas pelo elemento HTML `<section></section>`), que podem assumir qualquer agrupamento do conteúdo. De maneira geral, cada seção corresponde a um capítulo inteiro. As seções são divididas por um espaço em branco de oito vezes o tamanho do que há entre dois parágrafos e duas vezes o tamanho entre um parágrafo e um título dentro da mesma seção.
+É dividido em seções (determinadas pelo elemento HTML `<section></section>`), que podem assumir qualquer agrupamento do conteúdo. As seções são divididas por um espaço em branco de oito vezes o tamanho do que há entre dois parágrafos e duas vezes o tamanho entre um parágrafo e um título dentro da mesma seção.
 
 ![Espaçamento entre seções e outros elementos (parte 1)](https://github.com/SPURB/wiki-assets/blob/master/participe/espacamentos-secoes-1.jpg)
 ![Espaçamento entre seções e outros elementos (parte 2)](https://github.com/SPURB/wiki-assets/blob/master/participe/espacamentos-secoes-2.jpg)
