@@ -22,7 +22,7 @@ Em tamanhos reduzidos, o índice se localiza imediatamente antes do texto, no fo
 Os títulos devem ser significativos mas simples e, sempre que possível, curtos.
 
 # Conteúdo
-É dividido em seções (determinadas pelo elemento HTML `<section></section>`), que podem assumir qualquer agrupamento do conteúdo. As seções são divididas por um espaço em branco de oito vezes o tamanho do que há entre dois parágrafos e duas vezes o tamanho entre um parágrafo e um título dentro da mesma seção.
+É dividido em seções (determinadas pelo elemento HTML `<section></section>`), que podem assumir qualquer agrupamento do conteúdo. O espaço entre um parágrafo e um título `<h2>` (primeiro nível de título) é o dobro daquele entre um parágrafo e títulos de níveis inferiores e oito vezes o tamanho do que há entre dois parágrafos.
 
 ![Espaçamento entre seções e outros elementos (parte 1)](https://github.com/SPURB/wiki-assets/blob/master/participe/espacamentos-secoes-1.jpg)
 ![Espaçamento entre seções e outros elementos (parte 2)](https://github.com/SPURB/wiki-assets/blob/master/participe/espacamentos-secoes-2.jpg)
