@@ -1,5 +1,5 @@
 # Títulos e subtítulos
-Dentro de uma consulta, o título principal aparece na capa encapsulado pelas *tags* `<h1>` e `</h1>`. Os próximos níveis ficam dentro da coluna de texto e vão sendo reduzidos na medida em que o nível aumenta, e podem ser usados junto com um subtítulo de mesmo nível:
+Dentro de uma consulta, o título principal (o nome do objeto da consulta) aparece na capa, e a *tag* `<h1>` é reservada para esse fim. Os próximos níveis de título ficam dentro da coluna de texto e vão tendo seus tamanhos reduzidos na medida em que o nível aumenta, podendo ser usados juntos a um subtítulo de mesmo nível:
 
 ```HTML
 <h2>Título da seção</h2>
@@ -13,6 +13,8 @@ Dentro de uma consulta, o título principal aparece na capa encapsulado pelas *t
 | 3     | `h4`       | 140%                | 100%                   |
 | 4     | `h5`       | 120%                | 80%                    |
 | 5     | `h6`       | 100%                | 80%                    |
+
+![Tamanhos de títulos e subtítulos](https://github.com/SPURB/wiki-assets/blob/master/participe/titulos-subtitulos.gif)
 
 Os títulos de nível 1 são espaçados do conteúdo anterior no dobro do que os de níveis maiores.
 
@@ -44,14 +46,17 @@ São delimitadas pelas *tags* `<blockquote>` e `</blockquote>` e aparecem dentro
     <p class="fonte">Fonte da citação</p>
 </blockquote>
 ```
+![Exemplo de citação em bloco](https://github.com/SPURB/wiki-assets/blob/master/participe/blockquote.jpg)
 
-# Textos jurídicos na íntegra
-Uma forma particular de se fazer uma citação em bloco é atribuir a classe CSS "leg" ao elemento `blockquote`. Isso faz com que o texto fique dentro de um *box* (menos marcado que o de citação em bloco). O texto é dividido em parágrafos e a primeira linha de cada um tem uma indentação. Também é possível destacar um *caput*, atribuindo a classe "caput" à um elemento de parágrafo `p`.
+# Textos jurídicos
+Para reproduzir uma lei ou decreto, pode-se atribuir a classe CSS "leg" ao elemento `blockquote`. Isso faz com que o texto fique dentro de um *box* (menos marcado que o de citação em bloco). O texto é dividido em parágrafos e a primeira linha de cada um tem uma indentação. Também é possível destacar um *caput*, atribuindo a classe "caput" à um elemento de parágrafo `p`.
 ```HTML
 <blockquote class="leg">
-    <p class="caput">Caput do texto</p>
-    <p>Primeiro parágrafo.</p>
-    <p>Segundoparágrafo.</p>
-    ...
+    <p class="numero">LEI Nº 16.050, DE 31 DE JULHO DE 2014</p>
+    <p class="numero">(PROJETO DE LEI Nº 688/13, DO EXECUTIVO, APROVADO NA FORMA DE SUBSTITUTIVO DO LEGISLATIVO)</p>
+    <p class="caput">Aprova  a  Política  de  Desenvolvimento  Urbano  e  o  Plano  Diretor  Estratégico  do  Município  de  São  Paulo  e  revoga  a  Lei  nº  13.430/2002.</p>
+    <p>Art.  136.  Os  Projetos  de  Intervenção  Urbana,  elaborados  pelo Poder Público objetivam subsidiar e apresentar as propos-tas  de  transformações  urbanísticas,  econômicas  e  ambientais  nos  perímetros  onde  forem  aplicados  os  instrumentos (...)</p>
+    <p class="fonte">Fonte: <a href="">Plano Diretor Estratégico</a></p>
 </blockquote>
 ```
+![Exemplo de uma citação de uma lei](https://github.com/SPURB/wiki-assets/blob/master/participe/blockquote.leg.jpg)
