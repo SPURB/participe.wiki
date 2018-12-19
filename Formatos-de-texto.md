@@ -36,7 +36,25 @@ As listas ordenadas podem ser de quatro tipos (com números decimais ou romanos,
 | Números decimais (1, 2, 3...) | `decimais` |
 | Número romanos (I, II, III...) | `romanos` |
 | Letras minúsculas (a, b, c...) | `minusculas` |
-| Letras maiúsculas (A, B, C...) | `maiúsculas` |
+| Letras maiúsculas (A, B, C...) | `maiusculas` |
+
+# Listas de links
+Pode ser interessante utilizar uma lista de links para mostrar um repositório de materiais disponível para o usuário, ao disponibilizar, por exemplo, vários arquivos PDF (como capítulos separados de uma mesma publicação) ou um grupo de modelos de documento de texto editáveis.
+
+Para usar uma lista de links, é necessário atribuir a classe `links` à um elemento de lista (`ol` ou `ul`). Os itens da lista serão renderizados como uma série de botões com espaço para inserir um ícone, a descrição do link (nome do arquivo, por exemplo) e para informar o tamanho do arquivo, se necessário.
+
+```HTML
+<ul class="links">
+    <li>
+        <a href="">
+            <i><!-- espaço para inserir um ícone --></i>
+            <div><!-- nome do link --></div>
+            <span><!-- espaço para inserir o tamanho do arquivo --></span>
+        </a>
+    </li>
+</ul>
+```
+![Exemplo de lista de links](https://github.com/SPURB/wiki-assets/blob/master/participe/lista-de-links.jpg)
 
 # Citações em bloco
 São delimitadas pelas *tags* `<blockquote>` e `</blockquote>` e aparecem dentro de um *box* destacado do texto de parágrafo com um marcador de "abre aspas" antes da citação. Separa-se a citação em parágrafos encapsulados por `<p>` e `</p>`, e há a possibilidade de acrescentar a fonte da citação, aplicando a classe "fonte" à um elemento `p`:
