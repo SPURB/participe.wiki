@@ -3,3 +3,7 @@
 [Fontes e cores](https://github.com/SPURB/participe/wiki/Fontes-e-cores)
 
 [Layout](https://github.com/SPURB/participe/wiki/Layout)
+
+[Formatos de texto](https://github.com/SPURB/participe/wiki/Formatos-de-texto)
+
+[Formatos de caractere](https://github.com/SPURB/participe/wiki/Formatos-de-caractere)
