@@ -21,7 +21,7 @@ export default {
 <Tabela :dados="conteudo"></Tabela>
 ```
 
-O objeto objeto que contém as informações da tabela deve ser escrito em _JSON_ na seguinte estrutura:
+O objeto que contém as informações da tabela deve ser escrito em _JSON_ na seguinte estrutura:
 ```JS
 nome_do_objeto: {
     titulo: '', // título da tabela
