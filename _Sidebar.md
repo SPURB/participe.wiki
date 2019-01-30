@@ -7,3 +7,7 @@
 [Formatos de texto](https://github.com/SPURB/participe/wiki/Formatos-de-texto)
 
 [Formatos de caractere](https://github.com/SPURB/participe/wiki/Formatos-de-caractere)
+
+[Imagens](https://github.com/SPURB/participe/wiki/Imagens)
+
+[Tabelas](https://github.com/SPURB/participe/wiki/Tabelas)
