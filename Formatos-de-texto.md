@@ -45,7 +45,7 @@ Para usar uma lista de links, é necessário atribuir a classe `links` à um ele
 
 ```HTML
 <ul class="links">
-    <li>
+    <li> <!-- o conteúdo entre cada par de tags <li> e </li> se refere a um item da lista -->
         <a href="">
             <i><!-- espaço para inserir um ícone --></i>
             <div><!-- nome do link --></div>
