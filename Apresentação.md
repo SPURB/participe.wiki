@@ -1,4 +1,4 @@
-Bem vindo(a) ao wiki do [Participe](https://participe.gestaourbana.prefeitura.sp.gov.br/#/). 
+Bem vindo(a) ao wiki do [Participe](https://participe.gestaourbana.prefeitura.sp.gov.br/). 
 
 
 ## Iniciar
