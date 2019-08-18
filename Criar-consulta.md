@@ -38,5 +38,5 @@ Rode o comando `npm run serve`.
 
 A sua consulta está disponível em http://localhost:8080/minha-consulta-publica. 
 
-## Publicar
+## Publique
 Veja como [criar uma url de homologação](https://github.com/SPURB/participe/wiki/Homologacao-com-pull-request).

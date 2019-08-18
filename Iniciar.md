@@ -1,8 +1,7 @@
-# Iniciar
+### Pré-requisito:
+* [Nodejs](https://nodejs.org/en/)
 
-## Pré-requisito
-* [nodejs](https://nodejs.org/en/)
-
+### Instruções
 1. Clone este repositório ou o repositório da sua fork
 ```bash
 git clone https://github.com/SPURB/participe.git
