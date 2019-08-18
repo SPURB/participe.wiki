@@ -3,7 +3,7 @@ Bem vindo(a) ao wiki do [Participe](https://participe.gestaourbana.prefeitura.sp
 
 ## Iniciar
 Como iniciar uma consulta pública
-* [Iniciar]()
+* [Iniciar](https://github.com/SPURB/participe/wiki/Iniciar)
 * [Criar consulta](https://github.com/SPURB/participe/wiki/Criar-consulta)
 * [Publicar para homologação](https://github.com/SPURB/participe/wiki/Homologacao-com-pull-request)
 

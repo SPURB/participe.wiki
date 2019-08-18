@@ -1,4 +1,3 @@
-# Criar consulta
 Instruções para criar uma consulta.
 
 ## Altere
