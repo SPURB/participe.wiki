@@ -26,4 +26,4 @@ npm run serve
 
 ## Criar consulta
 
-Veja como [criar uma consulta](https://github.com/SPURB/participe/wiki/Homologacao-com-pull-request).
+Veja como [criar uma consulta](https://github.com/SPURB/participe/wiki/Criar-consulta).
