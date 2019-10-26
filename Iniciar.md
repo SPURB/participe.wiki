@@ -1,5 +1,6 @@
 ### Pré-requisito:
 * [Nodejs](https://nodejs.org/en/)
+* [Git](https://git-scm.com/)
 
 ### Instruções
 1. Clone este repositório ou o repositório da sua fork
