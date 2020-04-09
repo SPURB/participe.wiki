@@ -1,5 +1,4 @@
-[Apresentação](https://github.com/SPURB/participe/wiki/Apresentação.md)
-
+[Apresentação](https://github.com/SPURB/participe/wiki/Apresenta%C3%A7%C3%A3o)
 ## Iniciar
 [Iniciar](https://github.com/SPURB/participe/wiki/Iniciar)
 
