@@ -16,6 +16,8 @@
 
 [Formatos de texto](https://github.com/SPURB/participe/wiki/Formatos-de-texto)
 
+[ShareButtons] (https://github.com/SPURB/participe/wiki/Share-Buttons)
+
 [Formatos de caractere](https://github.com/SPURB/participe/wiki/Formatos-de-caractere)
 
 [Imagens](https://github.com/SPURB/participe/wiki/Imagens)
