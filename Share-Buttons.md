@@ -1,8 +1,14 @@
+### Share Buttons
+
+O comoponente ShareButtons permite o compartilhamento e a discussão de trechos de consultas:
+
+![Fluxo de discussão de trechos de consultas](https://user-images.githubusercontent.com/4117768/77806257-efc51d00-7062-11ea-96bb-bfe4387734ee.png)
+
 Para usar o componente ShareButtons em sua consulta, é necessário registrar o componente CommentsContext pois o mesmo já importa o componente ShareButtons que utiliza dos valores passados nas props do CommentsContext para realizar o compartilhamento de conteúdo com Facebook, Whatsapp e Twitter:
 
 ```Vue
 <script>
-import Tabela from '@/components/CommentsContext'
+import CommentsContext from '@/components/CommentsContext'
 
 export default {
     data () {
